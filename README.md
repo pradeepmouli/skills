@@ -1,6 +1,6 @@
 # Skills
 
-Custom agent skills for AI coding agents. Skills follow the [Agent Skills](https://agentskills.io/) format.
+My custom agent skills for AI coding agents. Skills follow the [Agent Skills](https://agentskills.io/) format.
 
 ## Available Skills
 
